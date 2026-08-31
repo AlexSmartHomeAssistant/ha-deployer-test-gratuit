@@ -39,7 +39,7 @@ const VUES = [
                 "spaceBetween": 16
               },
               "card_mod": {
-                "style": "/* Le bandeau de pagination est un calque pleine largeur en\n   z-index 10 : sans ceci il absorbe les clics des elements\n   situes en bas de carte. */\n.swiper-pagination {\n  pointer-events: none !important;\n}\n.swiper-pagination-bullet {\n  background: #CCCCCC !important;\n  opacity: 0.7 !important;\n}\n.swiper-pagination-bullet-active {\n  opacity: 1 !important;\n}\n.swiper-pagination-bullet:nth-child(1).swiper-pagination-bullet-active {\n  background: #FEBFD2 !important;\n}\n.swiper-pagination-bullet:nth-child(2).swiper-pagination-bullet-active {\n  background: #FFFFFF !important;\n}\n.swiper-pagination-bullet:nth-child(3).swiper-pagination-bullet-active {\n  background: #F8C471 !important;\n}\n.swiper-pagination-bullet:nth-child(4).swiper-pagination-bullet-active {\n  background: #EC7063 !important;\n}\n.swiper-pagination-bullet:nth-child(5).swiper-pagination-bullet-active {\n  background: #5DADE2 !important;\n}\n.swiper-pagination-bullet:nth-child(6).swiper-pagination-bullet-active {\n  background: #52BE80 !important;\n}\n.swiper-pagination-bullet:nth-child(7).swiper-pagination-bullet-active {\n  background: #BF71B2 !important;\n}\n"
+                "style": "/* Le bandeau de pagination est un calque pleine largeur en\n   z-index 10 : sans ceci il absorbe les clics des elements\n   situes en bas de carte. */\n.swiper-pagination {\n  pointer-events: none !important;\n}\n.swiper-pagination-bullet:not(.swiper-pagination-bullet-active) {\n  background: #CCCCCC !important;\n  opacity: 0.7 !important;\n}\n.swiper-pagination-bullet-active {\n  opacity: 1 !important;\n}\n.swiper-pagination-bullet:nth-child(1).swiper-pagination-bullet-active {\n  animation: puce-services 14s linear infinite;\n}\n.swiper-pagination-bullet:nth-child(2).swiper-pagination-bullet-active {\n  background: #FFFFFF !important;\n}\n.swiper-pagination-bullet:nth-child(3).swiper-pagination-bullet-active {\n  background: #F8C471 !important;\n}\n.swiper-pagination-bullet:nth-child(4).swiper-pagination-bullet-active {\n  background: #EC7063 !important;\n}\n.swiper-pagination-bullet:nth-child(5).swiper-pagination-bullet-active {\n  background: #5DADE2 !important;\n}\n.swiper-pagination-bullet:nth-child(6).swiper-pagination-bullet-active {\n  background: #52BE80 !important;\n}\n.swiper-pagination-bullet:nth-child(7).swiper-pagination-bullet-active {\n  background: #BF71B2 !important;\n}\n@keyframes puce-services {\n  0% { background-color: #FFFFFF; }\n  16.667% { background-color: #52BE80; }\n  33.333% { background-color: #F8C471; }\n  50% { background-color: #EC7063; }\n  66.667% { background-color: #5DADE2; }\n  83.333% { background-color: #BF71B2; }\n  100% { background-color: #FFFFFF; }\n}\n"
               },
               "cards": [
                 {
@@ -96,11 +96,11 @@ const VUES = [
                               "top": "18px !important"
                             },
                             {
-                              "animation": "ico7 6s linear infinite !important"
+                              "animation": "ico7 6s linear infinite, couleurs-services 14s linear infinite !important"
                             }
                           ]
                         },
-                        "extra_styles": "@keyframes ico7 {\n                from { transform: rotate(0deg)   scale(0.86); }\n                to   { transform: rotate(360deg) scale(0.86); }\n              }\n"
+                        "extra_styles": "@keyframes ico7 {\n                from { transform: rotate(0deg)   scale(0.86); }\n                to   { transform: rotate(360deg) scale(0.86); }\n              }\n@keyframes couleurs-services {\n  0% { color: #FFFFFF; }\n  16.667% { color: #52BE80; }\n  33.333% { color: #F8C471; }\n  50% { color: #EC7063; }\n  66.667% { color: #5DADE2; }\n  83.333% { color: #BF71B2; }\n  100% { color: #FFFFFF; }\n}\n"
                       },
                       {
                         "type": "markdown",
@@ -542,7 +542,7 @@ const VUES = [
                       },
                       {
                         "type": "markdown",
-                        "content": "### SÉCURITÉ\n\nAlarme, caméras et détection de vibration sur les ouvrants.",
+                        "content": "### SÉCURITÉ\n\nAlarme, caméras, détection de vibration sur les ouvrants et sirène extérieure",
                         "card_mod": {
                           "style": {
                             "ha-markdown$": "/* Un titre de niveau 3 et un paragraphe, plutot que du\n   HTML porteur de classes : Home Assistant assainit le\n   markdown et retire les attributs `class`, si bien que\n   `.t` / `.s` ne designaient rien. Le texte prenait donc\n   la couleur du theme Home Assistant du client --\n   illisible sur la carte claire.\n   Depuis le 31/08/2026 les deux portent la couleur de\n   la famille du volet -- via son jeton de couleur, donc\n   suivant le theme : le blanc d'Ouverture devient gris\n   fonce en clair. Les deux jetons de gris communs ne\n   servent plus que de repli sur le stack-in-card, pour\n   tout texte qui echapperait a ces deux regles.\n   (Aucun nom de jeton n'est ecrit ici : ecrit en toutes\n   lettres, il serait substitue comme les autres, ou\n   survivrait tel quel dans la vue livree au client.) */\nh3 {\n  text-align: center;\n  color: #BF71B2;\n  font-size: 30px;\n  font-weight: 900;\n  letter-spacing: 3px;\n  margin: 0 0 6px 0;\n}\np {\n  text-align: center;\n  color: #BF71B2;\n  font-size: 11px;\n  line-height: 1.4;\n  margin: 0;\n}\n",
@@ -582,7 +582,7 @@ const VUES = [
                 "spaceBetween": 16
               },
               "card_mod": {
-                "style": "/* Le bandeau de pagination est un calque pleine largeur en\n   z-index 10 : sans ceci il absorbe les clics des elements\n   situes en bas de carte. */\n.swiper-pagination {\n  pointer-events: none !important;\n}\n.swiper-pagination-bullet {\n  background: #AAAAAA !important;\n  opacity: 0.7 !important;\n}\n.swiper-pagination-bullet-active {\n  opacity: 1 !important;\n}\n.swiper-pagination-bullet:nth-child(1).swiper-pagination-bullet-active {\n  background: #FEBFD2 !important;\n}\n.swiper-pagination-bullet:nth-child(2).swiper-pagination-bullet-active {\n  background: #5A5A5A !important;\n}\n.swiper-pagination-bullet:nth-child(3).swiper-pagination-bullet-active {\n  background: #F8C471 !important;\n}\n.swiper-pagination-bullet:nth-child(4).swiper-pagination-bullet-active {\n  background: #EC7063 !important;\n}\n.swiper-pagination-bullet:nth-child(5).swiper-pagination-bullet-active {\n  background: #5DADE2 !important;\n}\n.swiper-pagination-bullet:nth-child(6).swiper-pagination-bullet-active {\n  background: #52BE80 !important;\n}\n.swiper-pagination-bullet:nth-child(7).swiper-pagination-bullet-active {\n  background: #BF71B2 !important;\n}\n"
+                "style": "/* Le bandeau de pagination est un calque pleine largeur en\n   z-index 10 : sans ceci il absorbe les clics des elements\n   situes en bas de carte. */\n.swiper-pagination {\n  pointer-events: none !important;\n}\n.swiper-pagination-bullet:not(.swiper-pagination-bullet-active) {\n  background: #AAAAAA !important;\n  opacity: 0.7 !important;\n}\n.swiper-pagination-bullet-active {\n  opacity: 1 !important;\n}\n.swiper-pagination-bullet:nth-child(1).swiper-pagination-bullet-active {\n  animation: puce-services 14s linear infinite;\n}\n.swiper-pagination-bullet:nth-child(2).swiper-pagination-bullet-active {\n  background: #5A5A5A !important;\n}\n.swiper-pagination-bullet:nth-child(3).swiper-pagination-bullet-active {\n  background: #F8C471 !important;\n}\n.swiper-pagination-bullet:nth-child(4).swiper-pagination-bullet-active {\n  background: #EC7063 !important;\n}\n.swiper-pagination-bullet:nth-child(5).swiper-pagination-bullet-active {\n  background: #5DADE2 !important;\n}\n.swiper-pagination-bullet:nth-child(6).swiper-pagination-bullet-active {\n  background: #52BE80 !important;\n}\n.swiper-pagination-bullet:nth-child(7).swiper-pagination-bullet-active {\n  background: #BF71B2 !important;\n}\n@keyframes puce-services {\n  0% { background-color: #FFFFFF; }\n  16.667% { background-color: #52BE80; }\n  33.333% { background-color: #F8C471; }\n  50% { background-color: #EC7063; }\n  66.667% { background-color: #5DADE2; }\n  83.333% { background-color: #BF71B2; }\n  100% { background-color: #FFFFFF; }\n}\n"
               },
               "cards": [
                 {
@@ -639,11 +639,11 @@ const VUES = [
                               "top": "18px !important"
                             },
                             {
-                              "animation": "ico7 6s linear infinite !important"
+                              "animation": "ico7 6s linear infinite, couleurs-services 14s linear infinite !important"
                             }
                           ]
                         },
-                        "extra_styles": "@keyframes ico7 {\n                from { transform: rotate(0deg)   scale(0.86); }\n                to   { transform: rotate(360deg) scale(0.86); }\n              }\n"
+                        "extra_styles": "@keyframes ico7 {\n                from { transform: rotate(0deg)   scale(0.86); }\n                to   { transform: rotate(360deg) scale(0.86); }\n              }\n@keyframes couleurs-services {\n  0% { color: #FFFFFF; }\n  16.667% { color: #52BE80; }\n  33.333% { color: #F8C471; }\n  50% { color: #EC7063; }\n  66.667% { color: #5DADE2; }\n  83.333% { color: #BF71B2; }\n  100% { color: #FFFFFF; }\n}\n"
                       },
                       {
                         "type": "markdown",
@@ -1085,7 +1085,7 @@ const VUES = [
                       },
                       {
                         "type": "markdown",
-                        "content": "### SÉCURITÉ\n\nAlarme, caméras et détection de vibration sur les ouvrants.",
+                        "content": "### SÉCURITÉ\n\nAlarme, caméras, détection de vibration sur les ouvrants et sirène extérieure",
                         "card_mod": {
                           "style": {
                             "ha-markdown$": "/* Un titre de niveau 3 et un paragraphe, plutot que du\n   HTML porteur de classes : Home Assistant assainit le\n   markdown et retire les attributs `class`, si bien que\n   `.t` / `.s` ne designaient rien. Le texte prenait donc\n   la couleur du theme Home Assistant du client --\n   illisible sur la carte claire.\n   Depuis le 31/08/2026 les deux portent la couleur de\n   la famille du volet -- via son jeton de couleur, donc\n   suivant le theme : le blanc d'Ouverture devient gris\n   fonce en clair. Les deux jetons de gris communs ne\n   servent plus que de repli sur le stack-in-card, pour\n   tout texte qui echapperait a ces deux regles.\n   (Aucun nom de jeton n'est ecrit ici : ecrit en toutes\n   lettres, il serait substitue comme les autres, ou\n   survivrait tel quel dans la vue livree au client.) */\nh3 {\n  text-align: center;\n  color: #BF71B2;\n  font-size: 30px;\n  font-weight: 900;\n  letter-spacing: 3px;\n  margin: 0 0 6px 0;\n}\np {\n  text-align: center;\n  color: #BF71B2;\n  font-size: 11px;\n  line-height: 1.4;\n  margin: 0;\n}\n",
