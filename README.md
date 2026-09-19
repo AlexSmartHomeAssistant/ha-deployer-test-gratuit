@@ -1,6 +1,6 @@
-# HA-Deployer — Test Gratuit
+# HA-Deploy — Test Gratuit
 
-Vitrine animée des 7 familles de modules HA-Deployer, en **thème sombre et
+Vitrine animée des 7 familles de modules HA-Deploy, en **thème sombre et
 thème clair**. Aucune entité n'est référencée : la carte s'affiche à
 l'identique sur n'importe quelle instance, y compris vierge.
 
@@ -43,7 +43,7 @@ une vue *Test Gratuit clair*.
 
 - **Site** : <https://alexsmarthomeassistant.github.io/ha-deployer-site/> —
   onglet *Test gratuit*, déploiement en un clic depuis le navigateur.
-- **À distance** : le runner HA-Deployer, qui déploie aussi les modules
+- **À distance** : le runner HA-Deploy, qui déploie aussi les modules
   complets (Météo, Temps, Éclairage…).
 
 ---

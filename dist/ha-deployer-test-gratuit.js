@@ -1,5 +1,5 @@
 /**
- * HA-Deployer -- Test Gratuit : strategie de tableau de bord.
+ * HA-Deploy -- Test Gratuit : strategie de tableau de bord.
  *
  * FICHIER GENERE par build_hacs_test_gratuit.py -- ne pas editer a la main.
  *
@@ -1130,7 +1130,7 @@ window.customStrategies = window.customStrategies || [];
 window.customStrategies.push({
   type: "ha-deployer-test-gratuit",
   strategyType: "dashboard",
-  name: "HA-Deployer — Test Gratuit",
+  name: "HA-Deploy — Test Gratuit",
   description: "Vitrine animee des 7 familles de modules, en theme sombre et clair."
 });
 
