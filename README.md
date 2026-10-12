@@ -41,7 +41,7 @@ une vue *Test Gratuit clair*.
 
 ## Autres façons de déployer
 
-- **Site** : <https://alexsmarthomeassistant.github.io/ha-deployer-site/> —
+- **Site** : <https://ha-deploy.pages.dev/> —
   onglet *Test gratuit*, déploiement en un clic depuis le navigateur.
 - **À distance** : le runner HA-Deploy, qui déploie aussi les modules
   complets (Météo, Temps, Éclairage…).
